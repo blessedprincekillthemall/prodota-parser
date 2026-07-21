@@ -1,0 +1,30 @@
+cmd{
+    parser{
+        main.go
+    }
+}
+
+internal{
+    liquipedia{
+        client.go   скачивание HTML
+        parser.go   разбор страницы
+        selectors.go    CSS-селекторы
+        service.go  объединяет client + parser
+    }
+
+    filesystem{
+        folders.go  создание каталогов
+        writer.go   запись txt
+        names.go    формирование имен папок
+    }
+
+    models{
+        tournament.go
+        match.go
+        map.go
+    }
+
+    config{
+        config.go
+    }
+}
